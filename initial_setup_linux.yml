@@ -25,7 +25,7 @@
       include_tasks: "{{ item }}"
       loop:
         - common_tasks/task_apt_update_upgrade.yml
-        - common_tasks/task_install_docker_engine_ubuntu-26-04
+        - common_tasks/task_install_docker_engine_ubuntu-26-04.yml
         #- common_tasks/task_install_docker_engine.yml
 
     - name: Change default password
