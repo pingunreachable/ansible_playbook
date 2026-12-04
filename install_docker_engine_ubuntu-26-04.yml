@@ -1,6 +1,6 @@
 ---
 - name: Install Docker Engine
-  hosts: single_server
+  hosts: initial_setup_server
   gather_facts: true
   become: yes
   become_method: sudo
@@ -43,7 +43,7 @@
       apt:
         update_cache: yes
         cache_valid_time: 86400
-        
+
     - name: Update apt and install Docker Engine
       apt:
         pkg:
