@@ -46,7 +46,7 @@
 
     - name: Update apt and install Docker Engine
       apt:
-        pkg:
+        name:
           - docker-ce
           - docker-ce-cli
           - containerd.io
