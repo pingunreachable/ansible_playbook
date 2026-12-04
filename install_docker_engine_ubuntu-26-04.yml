@@ -7,7 +7,7 @@
   connection: ssh
 
   tasks:
-    - name: Update apt cache - valid time so it is not marked by ansible by each execution
+    - name: Update apt cache
       apt:
         update_cache: yes
         cache_valid_time: 86400    
@@ -39,7 +39,7 @@
         state: present
         filename: docker
 
-    - name: Update apt cache - valid time so it is not marked by ansible by each execution
+    - name: Update apt cache
       apt:
         update_cache: yes
         cache_valid_time: 86400
