@@ -1,0 +1,15 @@
+---
+- name: Install essential linux apps and tools
+  hosts: initial_setup_server
+  gather_facts: true
+  become: yes
+  become_method: sudo
+  connection: ssh
+
+  tasks:
+    - name: Update apt and install xcpng guest tools
+      ansible.builtin.apt:
+        name:
+          - xe-guest-utilities
+        state: latest
+        update_cache: true
