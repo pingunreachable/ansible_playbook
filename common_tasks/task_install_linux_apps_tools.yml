@@ -1,0 +1,7 @@
+---
+- name: Update apt and install xcpng guest tools
+  ansible.builtin.apt:
+    name:
+      - xe-guest-utilities
+    state: latest
+    update_cache: true
