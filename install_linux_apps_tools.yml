@@ -1,6 +1,6 @@
 ---
 - name: Install essential linux apps and tools
-  hosts: initial_setup_server
+  hosts: single_server
   gather_facts: true
   become: yes
   become_method: sudo

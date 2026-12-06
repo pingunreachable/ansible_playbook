@@ -1,6 +1,6 @@
 ---
 - name: Depoly portainer agent
-  hosts: initial_setup_server
+  hosts: single_server
   gather_facts: true
   become: yes
   become_method: sudo
