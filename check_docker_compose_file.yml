@@ -1,0 +1,21 @@
+---
+- name: Check docker compose file
+  hosts: single_server
+  gather_facts: true
+  become: yes
+  become_method: sudo
+  connection: ssh
+
+  tasks:
+    - name: Check currency of file 
+      ansible.builtin.copy:
+        src: /var/lib/semaphore/{{ item }}/
+        dest: /home/ubtsvradmin/{{ item }}/
+        owner: ubtsvradmin
+        group: ubtsvradmin
+        directory_mode: '0775'
+        mode: '0775'
+      loop:
+         - portainer
+         - pihole
+         - unifi-controller      
