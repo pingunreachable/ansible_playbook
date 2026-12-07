@@ -1,6 +1,6 @@
 ---
 - name: Check docker compose file
-  hosts: single_server
+  hosts: linux_servers
   gather_facts: true
   become: yes
   become_method: sudo
